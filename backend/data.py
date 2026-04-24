@@ -1,0 +1,6 @@
+data = [{"question": "What is AI?", "answer": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems."}, 
+        {"question": "What is machine learning?", "answer": "Machine learning is a subset of AI that involves the use of algorithms and statistical models to enable computers to improve their performance on a specific task through experience."}, 
+        {"question": "What is deep learning?", "answer": "Deep learning is a subset of machine learning that uses neural networks with many layers (hence 'deep') to model complex patterns in data."}, 
+        {"question": "What is natural language processing?", "answer": "Natural language processing (NLP) is a branch of AI that focuses on the interaction between computers and humans through natural language, enabling machines to understand, interpret, and generate human language."},
+        {"question": "What is FastAPI?", "answer": "FastAPI is a web framework"},
+        {"question": "What is Python?", "answer": "Python is a programming language"}]
